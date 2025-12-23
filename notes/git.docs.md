@@ -1,5 +1,16 @@
 # Git Professional Reference Guide
 
+
+
+Git & GitHub Crash Course for Beginners [2026]
+https://www.youtube.com/watch?v=mAFoROnOfHs
+
+
+
+Complete GitHub Actions Course - From BEGINNER to PRO
+https://www.youtube.com/watch?v=Xwpi0ITkL3U
+
+
 > A comprehensive guide to Git commands for professional development workflows.
 
 ---
@@ -31,7 +42,7 @@ git config --global user.email "your.email@example.com"
 ```
 
 ### View Configuration
-
+git
 ```bash
 git config --list
 git config --global --list
